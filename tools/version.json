@@ -1,43 +1,43 @@
 {
-    "rev":  114,
-    "version":  "4.114",
-    "published":  "2026-11-28T07:46:40Z",
+    "rev":  115,
+    "version":  "4.115",
+    "published":  "2026-12-02T23:39:51Z",
     "files":  [
                   {
-                      "name":  "ARC-Server-Setup-update-114.exe",
-                      "size":  2623928,
-                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/tools/ARC-Server-Setup-update-114.exe",
-                      "sha256":  "810a883466508f88157725ba25b1b7cee692581795595a40100964831c3009e1"
+                      "name":  "ARC-Server-Setup-update-115.exe",
+                      "size":  2623976,
+                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/tools/ARC-Server-Setup-update-115.exe",
+                      "sha256":  "a253fb578fc5d927b1293b0fe4f64acf3e1220246f76d7250f3e23dee3b01846"
                   },
                   {
-                      "name":  "ARC-Server-update-114.apk",
+                      "name":  "ARC-Server-update-115.apk",
                       "size":  2073662,
-                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/tools/ARC-Server-update-114.apk",
-                      "sha256":  "6053fa79c4535204f8cb70f0e6f752451ffab499ea1e82aeffc47a065bf85ee3"
+                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/tools/ARC-Server-update-115.apk",
+                      "sha256":  "dd01323536815e07507b82e41f7a40f8232ac215f431206238cc93bad39fc4e0"
                   },
                   {
-                      "name":  "ARC-Server-update-114.msi",
+                      "name":  "ARC-Server-update-115.msi",
                       "size":  630784,
-                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/tools/ARC-Server-update-114.msi",
-                      "sha256":  "60ab0904d1912065974a5c58a3c6c3c56fa870e75f96cffb792f5fa6a2407473"
+                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/tools/ARC-Server-update-115.msi",
+                      "sha256":  "1412821f413d2d71a73ffba30194074bff8830d333db4ae9b5c8122eab02e381"
                   },
                   {
-                      "name":  "Atronic-Tools-Setup-update-114.exe",
-                      "size":  4496760,
-                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/tools/Atronic-Tools-Setup-update-114.exe",
-                      "sha256":  "5fe2e1cbca7c6544572346d5ab5791190a9f3de27f37eb0901c3c5c43e28780e"
+                      "name":  "Atronic-Tools-Setup-update-115.exe",
+                      "size":  4497112,
+                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/tools/Atronic-Tools-Setup-update-115.exe",
+                      "sha256":  "997d9a7c61c647fe3ccfcd2003f1a4572afd62705301fb6c535aeb72d5b0e30b"
                   },
                   {
-                      "name":  "Atronic-Tools-update-114.apk",
+                      "name":  "Atronic-Tools-update-115.apk",
                       "size":  2716796,
-                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/tools/Atronic-Tools-update-114.apk",
-                      "sha256":  "e095924645aff97f70d2993fe1eddcb645d84d1b4b35ccaff5f80734b050931c"
+                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/tools/Atronic-Tools-update-115.apk",
+                      "sha256":  "4353fc97acfa0b4058e1013e250c33f4efd2f03a73fdf2cf3d82ce0d6eb33e00"
                   },
                   {
-                      "name":  "Atronic-Tools-update-114.zip",
-                      "size":  2474261,
-                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/tools/Atronic-Tools-update-114.zip",
-                      "sha256":  "8ac5c895869accb5980fdef7239786c1a78732f25057801cc2fc44753fcae623"
+                      "name":  "Atronic-Tools-update-115.zip",
+                      "size":  2474473,
+                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/tools/Atronic-Tools-update-115.zip",
+                      "sha256":  "1735483ecfdb7255f7f8ea16f9498787953a70addc57a2fbed019d37a2ddef0c"
                   }
               ]
 }
