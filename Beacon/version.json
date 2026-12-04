@@ -1,0 +1,13 @@
+{
+    "rev":  100,
+    "version":  "1.00",
+    "published":  "2026-12-04T04:11:27Z",
+    "files":  [
+                  {
+                      "name":  "Atronic-Beacon-update-100.apk",
+                      "size":  22978965,
+                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/Beacon/Atronic-Beacon-update-100.apk",
+                      "sha256":  "66805390881ffceff893e733a21be6e5bd2922d895b720ac63325bf4c0150116"
+                  }
+              ]
+}
