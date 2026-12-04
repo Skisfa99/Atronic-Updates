@@ -1,13 +1,13 @@
 {
-  "rev": 205,
-  "version": "2.05",
-  "published": "2026-12-04T08:21:07Z",
+  "rev": 206,
+  "version": "2.06",
+  "published": "2026-12-04T14:21:53Z",
   "files": [
     {
-      "name": "Atronic-Beacon-update-205.apk",
-      "size": 23340149,
-      "url": "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/Beacon/Atronic-Beacon-update-205.apk",
-      "sha256": "c2d57256dab697bc087451b5cf17cffeecef36379e1120d8bb29cff0e4218968"
+      "name": "Atronic-Beacon-update-206.apk",
+      "size": 23348341,
+      "url": "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/Beacon/Atronic-Beacon-update-206.apk",
+      "sha256": "18a3499f4005248ce7731e28aa07e061066acc63adcc574ace01a099ee844740"
     }
   ]
 }
