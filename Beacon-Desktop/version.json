@@ -1,14 +1,14 @@
 {
-  "rev": 2371,
-  "version": "2.37.1",
-  "published": "2026-12-08T20:10:35Z",
+  "rev": 2372,
+  "version": "2.37.2",
+  "published": "2026-12-08T20:16:10Z",
   "files": [
     {
-      "name": "Atronic-Beacon-Console-Setup-2.37.1.exe",
-      "version": "2.37.1",
-      "size": 83939264,
-      "sha256": "da52fca1ae65247bfead259190108f9e9e1fae84caad0d209736074f3b1891c9",
-      "url": "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/Beacon-Desktop/Atronic-Beacon-Console-Setup-2.37.1.exe"
+      "name": "Atronic-Beacon-Console-Setup-2.37.2.exe",
+      "version": "2.37.2",
+      "size": 83941512,
+      "sha256": "598bff2804da5fcceebc36124715fe813e13a483a03d8aeb8a268bd401f6c0bc",
+      "url": "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/Beacon-Desktop/Atronic-Beacon-Console-Setup-2.37.2.exe"
     }
   ]
 }
