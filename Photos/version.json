@@ -1,8 +1,8 @@
 {
-  "rev": 18,
-  "version": "3.18",
-  "published": "2026-12-10T03:08:39Z",
+  "rev": 19,
+  "version": "3.19",
+  "published": "2026-12-10T03:53:01Z",
   "files": [
-    { "name": "Atronic-Photos-update-18.apk", "size": 9127045, "url": "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/Photos/Atronic-Photos-update-18.apk", "sha256": "389b7984286632bbf656675f3b95e695042cfdc17983bb8e592dcb31e6463da8" }
+    { "name": "Atronic-Photos-update-19.apk", "size": 9127485, "url": "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/Photos/Atronic-Photos-update-19.apk", "sha256": "0bb1862910895edbb7f3b0f9076e3c94172d4a7f85b572499fae9d9376a960af" }
   ]
 }
