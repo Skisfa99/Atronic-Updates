@@ -1,7 +1,7 @@
 # Atronic Photos updates
 
-Current: update 15 (version 3.15). Atronic Photos and Files checks this folder and installs newer APKs signed with its key.
+Current: update 16 (version 3.16). Atronic Photos and Files checks this folder and installs newer APKs signed with its key.
 
 | File | What it is |
 |---|---|
-| [Atronic-Photos-update-15.apk](Atronic-Photos-update-15.apk) | Atronic Photos and Files for Android (open it on the phone; it updates itself after that) |
+| [Atronic-Photos-update-16.apk](Atronic-Photos-update-16.apk) | Atronic Photos and Files for Android (open it on the phone; it updates itself after that) |
