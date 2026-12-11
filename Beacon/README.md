@@ -1,7 +1,7 @@
 # Atronic Beacon updates
 
-Current version: **2.51** (published 2026-12-11T04:02:47Z)
+Current version: **2.52** (published 2026-12-11T18:55:43Z)
 
-- [Atronic-Beacon-update-251.apk](https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/Beacon/Atronic-Beacon-update-251.apk)
+- [Atronic-Beacon-update-252.apk](https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/Beacon/Atronic-Beacon-update-252.apk)
 
 The Beacon app checks `version.json` here and offers the newest APK.
