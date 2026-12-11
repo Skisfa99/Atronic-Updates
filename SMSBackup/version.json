@@ -1,8 +1,8 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/SMSBackup/Atronic-SMSBackup-1.0.apk",
-  "sha256": "93f3580bd282261f1dc6c18f096871becd3257eaf685c3a20f3924464e7e8a5f",
-  "published": "2026-12-11T18:03:00Z",
-  "notes": "- First release\n- Back up text messages and call log to any folder\n- Restore without duplicates\n- View a backup\n- Daily or weekly scheduled backups"
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkUrl": "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/SMSBackup/Atronic-SMSBackup-1.1.apk",
+  "sha256": "ebde7b9dc097942a15d6db0e6805393a702dbdb3fba83861d922b36d022c3a95",
+  "published": "2026-12-11T18:07:43Z",
+  "notes": "- Choose how many automatic backups to keep (1 to 100, or all)\n- Backups made with Back up now are never deleted"
 }
