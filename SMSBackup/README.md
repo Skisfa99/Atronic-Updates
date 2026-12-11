@@ -1,10 +1,10 @@
 # Atronic SMS Backup updates
 
-Current: version 1.2. From 1.2 on, the app checks `version.json` here every time it opens, then downloads, installs and reopens on its own.
+Current: version 1.3. From 1.2 on, the app checks `version.json` here every time it opens, then downloads, installs and reopens on its own.
 
 | File | What it is |
 |---|---|
-| [Atronic-SMSBackup-1.2.apk](Atronic-SMSBackup-1.2.apk) | Current: Atronic SMS Backup 1.2 for Android 8.0 and newer (open it on the phone to install) |
-| [Atronic-SMSBackup-1.1.apk](Atronic-SMSBackup-1.1.apk) | Previous version |
+| [Atronic-SMSBackup-1.3.apk](Atronic-SMSBackup-1.3.apk) | Current: Atronic SMS Backup 1.3 for Android 8.0 and newer (open it on the phone to install) |
+| [Atronic-SMSBackup-1.2.apk](Atronic-SMSBackup-1.2.apk) | Previous version |
 
-SHA-256 (1.2): `fcf2f8d8807347ceb339948a8adb9cf1e622017a53cd2a28ae11169a01cb8f6d`
+SHA-256 (1.3): `960e901206c26d41c997efc3e167a0cffa38f41b36948a621516ec2a39e221ba`
