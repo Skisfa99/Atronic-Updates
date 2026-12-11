@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apkUrl": "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/SMSBackup/Atronic-SMSBackup-1.3.apk",
-  "sha256": "960e901206c26d41c997efc3e167a0cffa38f41b36948a621516ec2a39e221ba",
-  "published": "2026-12-11T18:17:40Z",
-  "notes": "- New home screen: last backup, scheduled backup and needs-attention cards, with a Back up now button\n- Pick the time of day for scheduled backups"
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apkUrl": "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/SMSBackup/Atronic-SMSBackup-1.4.apk",
+  "sha256": "3d49bcb18c6ed3f60aa5bbd0ba40a169d5f7a9af0d80c7edc0814c3cc44920a6",
+  "published": "2026-12-11T18:25:16Z",
+  "notes": "- Backups now include picture messages (MMS) with all their photos and attachments\n- Restore puts the photos back\n- Tap a picture message in the backup viewer to see its photos"
 }
