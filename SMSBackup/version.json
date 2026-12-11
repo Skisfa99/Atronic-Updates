@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apkUrl": "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/SMSBackup/Atronic-SMSBackup-1.1.apk",
-  "sha256": "ebde7b9dc097942a15d6db0e6805393a702dbdb3fba83861d922b36d022c3a95",
-  "published": "2026-12-11T18:07:43Z",
-  "notes": "- Choose how many automatic backups to keep (1 to 100, or all)\n- Backups made with Back up now are never deleted"
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkUrl": "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/SMSBackup/Atronic-SMSBackup-1.2.apk",
+  "sha256": "fcf2f8d8807347ceb339948a8adb9cf1e622017a53cd2a28ae11169a01cb8f6d",
+  "published": "2026-12-11T18:09:36Z",
+  "notes": "- Updates itself: checks on launch, downloads, installs and reopens\n- Choose how many automatic backups to keep (from 1.1)"
 }
