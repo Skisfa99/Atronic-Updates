@@ -6,6 +6,7 @@ Release builds and update feeds for Atronic Systems apps. Source code lives in e
 |---|---|---|
 | `GPS/` | Atronic Speed (Android) | https://github.com/Skisfa99/Atronic-Speed |
 | `sync/` | Atronic Sync (Android) | https://github.com/Skisfa99/Atronic-Sync |
+| `SMSBackup/` | Atronic SMS Backup (Android) | https://github.com/Skisfa99/Atronic-SMSBackup |
 | `tools/` | Atronic Tools and ARC Server (Windows and Android) | https://github.com/Skisfa99/Atronic-Tools |
 | `Beacon-Agent/` | Atronic Beacon Agent (Windows computer agent, 1.0.0, signed with the self-signed Atronic Systems LLC cert; SHA-256 in its README) | |
 
