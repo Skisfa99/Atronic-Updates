@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apkUrl": "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/SMSBackup/Atronic-SMSBackup-1.5.apk",
-  "sha256": "7dbc05434ac38926273909d6ab3559bc945ac1833f35c953200e347d0cc1d38b",
-  "published": "2026-12-11T18:32:58Z",
-  "notes": "- New Back up now screen with backup locations: phone, Google Drive, OneDrive, Dropbox, WebDAV, email\n- Back up as default SMS app to include hidden chat (RCS) messages\n- Choose conversations, dates, and whether to include photos\n- Cancel a backup while it runs\n- Large backups with videos no longer run out of memory"
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/SMSBackup/Atronic-SMSBackup-1.6.apk",
+  "sha256": "4582d65378803220c2fbf6a92f286a88e3f6212b39ef3b45821921f69d45fcae",
+  "published": "2026-12-11T19:06:16Z",
+  "notes": "- Chain copy: after the local backup, copy it to a network share (SMB), with a switch to turn it off\n- Test connection and Sync now buttons; failed copies retry automatically\n- Saved passwords are now encrypted"
 }
