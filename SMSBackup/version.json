@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/SMSBackup/Atronic-SMSBackup-1.7.apk",
-  "sha256": "76f2b2863f3e83108c96d0fc80998d349f59253958e8beda6891be613d3d98ba",
-  "published": "2026-12-12T22:59:10Z",
-  "notes": "- Status under 'Back up as default SMS app' shows whether Android allows it\n- One-tap button to App info to turn on Allow restricted settings, with steps\n- If Android refuses, you can back up without it (or restore the call log only)"
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apkUrl": "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/SMSBackup/Atronic-SMSBackup-1.8.apk",
+  "sha256": "6be2c66d1c020c11232ac55a37b73b86d9d2eaab53f24e39a8acf1eecf851977",
+  "published": "2026-12-12T23:06:34Z",
+  "notes": "- Recognises when Atronic SMS Backup is already your messaging app, so it no longer asks again\n- Better check of whether Android allows it to become the messaging app\n- Shows which app is the messaging app right now"
 }
