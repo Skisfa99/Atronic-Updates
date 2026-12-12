@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "apkUrl": "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/SMSBackup/Atronic-SMSBackup-1.6.apk",
-  "sha256": "4582d65378803220c2fbf6a92f286a88e3f6212b39ef3b45821921f69d45fcae",
-  "published": "2026-12-11T19:06:16Z",
-  "notes": "- Chain copy: after the local backup, copy it to a network share (SMB), with a switch to turn it off\n- Test connection and Sync now buttons; failed copies retry automatically\n- Saved passwords are now encrypted"
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apkUrl": "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/SMSBackup/Atronic-SMSBackup-1.7.apk",
+  "sha256": "76f2b2863f3e83108c96d0fc80998d349f59253958e8beda6891be613d3d98ba",
+  "published": "2026-12-12T22:59:10Z",
+  "notes": "- Status under 'Back up as default SMS app' shows whether Android allows it\n- One-tap button to App info to turn on Allow restricted settings, with steps\n- If Android refuses, you can back up without it (or restore the call log only)"
 }
