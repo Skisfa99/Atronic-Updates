@@ -1,0 +1,13 @@
+{
+    "rev":  2,
+    "version":  "1.2",
+    "published":  "2026-12-12T23:50:31Z",
+    "files":  [
+                  {
+                      "name":  "Atronic-Photos-Desktop-Setup-update-2.exe",
+                      "size":  2147928,
+                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/Photos-Desktop/Atronic-Photos-Desktop-Setup-update-2.exe",
+                      "sha256":  "f9888f6a00d7fcf77eb3017f750ac79ba4d6b4d4f8d1840cc60d3b530a5e2e06"
+                  }
+              ]
+}
