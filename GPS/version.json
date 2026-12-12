@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "5.29",
-  "apkUrl": "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/GPS/AtronicSpeed-5.29.apk",
-  "notes": "- Nav tab: the Map button opens a free OpenStreetMap\n- Tap a spot, then Save waypoint, and it goes straight into your waypoints"
+  "versionCode": 30,
+  "versionName": "5.30",
+  "apkUrl": "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/GPS/AtronicSpeed-5.30.apk",
+  "notes": "- New app icon: blue ring and arrow with the green crosshair, now filling the whole icon"
 }
