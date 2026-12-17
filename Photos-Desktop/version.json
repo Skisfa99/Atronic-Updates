@@ -1,13 +1,13 @@
 {
-    "rev":  3,
-    "version":  "1.3",
-    "published":  "2026-12-14T08:52:23Z",
+    "rev":  4,
+    "version":  "1.4",
+    "published":  "2026-12-17T10:15:54Z",
     "files":  [
                   {
-                      "name":  "Atronic-Photos-Desktop-Setup-update-3.exe",
-                      "size":  18193088,
-                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/Photos-Desktop/Atronic-Photos-Desktop-Setup-update-3.exe",
-                      "sha256":  "a018a468d263cfc4d8ea1ab67bbb868a109e0e34447360991b4c2585c72341af"
+                      "name":  "Atronic-Photos-Desktop-Setup-update-4.exe",
+                      "size":  18189416,
+                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/Photos-Desktop/Atronic-Photos-Desktop-Setup-update-4.exe",
+                      "sha256":  "c551186477b5655085d53b9a2b18532607a0253c7ada7c8b07bfc2f024b4dbd4"
                   }
               ]
 }
