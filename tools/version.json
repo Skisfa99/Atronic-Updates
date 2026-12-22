@@ -1,43 +1,43 @@
 {
-    "rev":  132,
-    "version":  "4.132",
-    "published":  "2026-12-22T19:37:25Z",
+    "rev":  133,
+    "version":  "4.133",
+    "published":  "2026-12-22T20:02:39Z",
     "files":  [
                   {
-                      "name":  "ARC-Server-Setup-update-132.exe",
-                      "size":  2606664,
-                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/tools/ARC-Server-Setup-update-132.exe",
-                      "sha256":  "a39a2d230bb370a18b996a09c062c7d44ac931a4c29a7434d67a5c14837d9aa9"
+                      "name":  "ARC-Server-Setup-update-133.exe",
+                      "size":  2606880,
+                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/tools/ARC-Server-Setup-update-133.exe",
+                      "sha256":  "5b8dbf7ec071d99975bebe722d08d1cea0362afbb01e270561c1fdf4042614a0"
                   },
                   {
-                      "name":  "ARC-Server-update-132.apk",
+                      "name":  "ARC-Server-update-133.apk",
                       "size":  2073662,
-                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/tools/ARC-Server-update-132.apk",
-                      "sha256":  "c1a53f054f84f591f949084285ce984f87f4b6cad76c4912f47cde159ec10c20"
+                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/tools/ARC-Server-update-133.apk",
+                      "sha256":  "3d2c9d6d0007df0edb84ffc34605a50376c14838324c842005976c918a8044e6"
                   },
                   {
-                      "name":  "ARC-Server-update-132.msi",
+                      "name":  "ARC-Server-update-133.msi",
                       "size":  614400,
-                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/tools/ARC-Server-update-132.msi",
-                      "sha256":  "9313336780916ec9c477e5bc593f95e6a136427fc8ccfbcf88613d7d8b7ec9cc"
+                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/tools/ARC-Server-update-133.msi",
+                      "sha256":  "c58141b9e0baf5177b5854860656c8209ef3895b4081c72a3135b737adc9f017"
                   },
                   {
-                      "name":  "Atronic-Tools-Setup-update-132.exe",
-                      "size":  4412232,
-                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/tools/Atronic-Tools-Setup-update-132.exe",
-                      "sha256":  "f45518800f75149e6ca77888de617444252cfb1c4591b2220b058fc1eb3debec"
+                      "name":  "Atronic-Tools-Setup-update-133.exe",
+                      "size":  4412648,
+                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/tools/Atronic-Tools-Setup-update-133.exe",
+                      "sha256":  "0e66095a756643859cde395608d5d84336951fddb74f275469192667706a5835"
                   },
                   {
-                      "name":  "Atronic-Tools-update-132.apk",
+                      "name":  "Atronic-Tools-update-133.apk",
                       "size":  2770625,
-                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/tools/Atronic-Tools-update-132.apk",
-                      "sha256":  "07cee2d4c2e1ac3f22fccf2d295f967474fbaf286b9ce7c73d420cd4b9e191d8"
+                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/tools/Atronic-Tools-update-133.apk",
+                      "sha256":  "984523ac0e57112c99052929a8549ef1a809bb15d091c961d7f7ee495f6cc5c1"
                   },
                   {
-                      "name":  "Atronic-Tools-update-132.zip",
-                      "size":  2448584,
-                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/tools/Atronic-Tools-update-132.zip",
-                      "sha256":  "aa7b1438ec7a02292c876d89fef4263ac39eed192fd9d0c1681ebf2b3dd8a697"
+                      "name":  "Atronic-Tools-update-133.zip",
+                      "size":  2448844,
+                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/tools/Atronic-Tools-update-133.zip",
+                      "sha256":  "cb1390f1cf38023eeea046a1b12f979e1c43499cd37dd1a65f78ca39fd725625"
                   }
               ]
 }
