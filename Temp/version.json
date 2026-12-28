@@ -1,0 +1,14 @@
+{
+    "rev":  7,
+    "version":  "2.7",
+    "published":  "2026-12-28T04:49:54Z",
+    "files":  [
+                  {
+                      "name":  "AtronicTempConsole-Setup-2.7.exe",
+                      "size":  6928304,
+                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/Temp/AtronicTempConsole-Setup-2.7.exe",
+                      "sha256":  "9e27eb5208fbd2a0470f3032514f7b4a10c4d4f503c8dfb0142ce258a2690694"
+                  }
+              ],
+    "signature":  "hYOTc+mbVNzGNOUexYUoS8kAOkderOgtqKmBJLNFX844xWn7TMpL+bc0CJDjzILnQ86zGwS9C0WXHWQR1tNR8tJxQeYeIAo6+nIGvaaKCi09k5jhVFBGeMz5W1Prh+pq/NpXzyZoKvqi0zPlR9O85zG71nYrjJEScYLt6aOd3xuruFrMbmD2ZLjpIKTP8gKc7Ca3zJ76/Tfg9Tha/F8RWpsy2xoyEa2hu7Vj+mBHvW6+rCaHy0mWOQy/7gmcQ5NBczUZmbzS2SfUx56nE7oFFXJM7O32gCJnDWxdA5OhQ0jKL7yE4M99F797ItezuD2Dhabr7FC/h3YHqwJH4k3OImRYs3tFnoNOlsl45Tq+ot9H2bKhNJZpdKx+sREW54o6kcigG7EXPwhenOCu2zR3124mbg5Bnp2C9jdNSDO3I3j99tnlC7eXuysob2rY1Umr630dVEldeMdJvfYK1EHLBTZu6rrc1J/PLCb6EzguCHnGK6Ax4GVnqqPzmT3gm/Fk"
+}
