@@ -1,0 +1,8 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apkUrl": "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/Temp-Android/AtronicTemp-1.0.apk",
+  "sha256": "c48528475f7b4f041b27f0a76cec8f71a1a38363f2861226fa1ec7f252e63a58",
+  "published": "2026-12-29T20:20:21Z",
+  "notes": "First version: gauges and graphs of the computers that run Atronic Temp Console 2.13 or newer."
+}
