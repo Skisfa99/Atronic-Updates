@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apkUrl": "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/Temp-Android/AtronicTemp-1.1.apk",
-  "sha256": "1972d440b265969c4a3289fcf2f7bf2da381c75b3dd981e3ef6322554ea60526",
-  "published": "2026-12-30T00:38:00Z",
-  "notes": "- Add a computer by its IP address and the code in its Phone window\n- Computers are listed as their IP address with the name in parentheses, and the app connects to that address first\n- Needs Atronic Temp Console 2.15 to add by IP address"
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkUrl": "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/Temp-Android/AtronicTemp-1.2.apk",
+  "sha256": "56a0ee0d14e7b297c13ee07a167305240dcefdcacb8b0724b753b4fff8a390ba",
+  "published": "2026-12-30T02:34:28Z",
+  "notes": "- The Graphs tab shows the fan mode and each zone's speed at the top, like the Gauges tab"
 }
