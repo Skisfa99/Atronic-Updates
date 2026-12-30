@@ -1,8 +1,8 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/Temp-Android/AtronicTemp-1.0.apk",
-  "sha256": "c48528475f7b4f041b27f0a76cec8f71a1a38363f2861226fa1ec7f252e63a58",
-  "published": "2026-12-29T20:20:21Z",
-  "notes": "First version: gauges and graphs of the computers that run Atronic Temp Console 2.13 or newer."
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkUrl": "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/Temp-Android/AtronicTemp-1.1.apk",
+  "sha256": "1972d440b265969c4a3289fcf2f7bf2da381c75b3dd981e3ef6322554ea60526",
+  "published": "2026-12-30T00:38:00Z",
+  "notes": "- Add a computer by its IP address and the code in its Phone window\n- Computers are listed as their IP address with the name in parentheses, and the app connects to that address first\n- Needs Atronic Temp Console 2.15 to add by IP address"
 }
