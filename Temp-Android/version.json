@@ -1,8 +1,8 @@
 {
-  "versionCode": 20018,
-  "versionName": "2.18",
-  "apkUrl": "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/Temp-Android/AtronicTemp-2.18.apk",
-  "sha256": "194c8f12ae9adeba969a3eada20cc6995db27638cae164b137201429a5f2e792",
-  "published": "2026-12-30T14:43:53Z",
-  "notes": "- The app now carries the same version number as Atronic Temp Console on the computer\n- Nothing else changed"
+  "versionCode": 20019,
+  "versionName": "2.19",
+  "apkUrl": "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/Temp-Android/AtronicTemp-2.19.apk",
+  "sha256": "a4a076d30cbce0737ca797231cc18e2f17ffbfe990a800a7d06ecc7798e83d28",
+  "published": "2026-12-30T14:49:22Z",
+  "notes": "- The version shows in the top right corner"
 }
