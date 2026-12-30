@@ -1,8 +1,8 @@
 {
-  "versionCode": 20020,
-  "versionName": "2.20",
-  "apkUrl": "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/Temp-Android/AtronicTemp-2.20.apk",
-  "sha256": "4d1ff6337152c31e70f0993389f7e4a5147f0e338e820a68a5dfdb5a1c4c4f7e",
-  "published": "2026-12-30T15:07:57Z",
-  "notes": "- No changes in the phone app. The number follows Atronic Temp Console 2.20 on the computer"
+  "versionCode": 20021,
+  "versionName": "2.21",
+  "apkUrl": "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/Temp-Android/AtronicTemp-2.21.apk",
+  "sha256": "9d28d943613fa24c55ef98d1fb1e9ece073d9cf7852ea93c8005d812f3bd70b4",
+  "published": "2026-12-30T17:48:09Z",
+  "notes": "- No changes in the phone app. The number follows Atronic Temp Console 2.21 on the computer"
 }
