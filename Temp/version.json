@@ -1,14 +1,14 @@
 {
-    "rev":  15,
-    "version":  "2.15",
-    "published":  "2026-12-30T00:40:14Z",
+    "rev":  16,
+    "version":  "2.16",
+    "published":  "2026-12-30T05:11:16Z",
     "files":  [
                   {
-                      "name":  "AtronicTempConsole-Setup-2.15.exe",
-                      "size":  7162536,
-                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/Temp/AtronicTempConsole-Setup-2.15.exe",
-                      "sha256":  "664774d77f59cfb30e9e2575607eb66f1365eb5607d8907f61d2919400e3210c"
+                      "name":  "AtronicTempConsole-Setup-2.16.exe",
+                      "size":  7165200,
+                      "url":  "https://raw.githubusercontent.com/Skisfa99/Atronic-Updates/main/Temp/AtronicTempConsole-Setup-2.16.exe",
+                      "sha256":  "1b4f280ab68e1cd49238bb6c68acaa7743141f173b6722975e0e5d7deb812f79"
                   }
               ],
-    "signature":  "ZiKe5z/DAxf6nIR9/Cjcmxq0zM86V7rz2eHMjUhoH0adtXjCLz43YLt1EBtxauvuMNCYrXc3BAnKKpLUoouz+zQaIZnCzn131IGpDuRX1YMOIlIVbNMQUGH7KuYZQyOc6gaJdx3w3ArAib4qnbFJo0e78dbKtr1iGmJO0WMEtOoO+r/Uq5FblT5WkSA7nDEKETorMRRVfkxvIKj4Iqhz+EXeKoFyTWpYnlPuvKy35p+ZX5UCIF9KGr8jIL6eSryxZq7MUH6cK7sYfUjy9CZDsisVAHT+Y3KlO1Bx3wYC/CDedw4XmGX7yNwOtYsxGqCVjaDW7fNxyhcdnrj5NIVcu4CT6a6EsGx9095WKZcrpnxeoB+3LytS5gS53vOCZgaXtjjjjDF9jXe4FNCpeXjf4D+f1u1n+l0GbQJk6RhrAHYCDLVfo8bO2BaZ7tsCP17WzBdadcc7ZBCAfUBBzKGLEK9FSHkQidg1MN2ptMHfSGd2Xxi3LVFlcAQ67HZ7Niwv"
+    "signature":  "appZMhsOmBshYCepvXn1/5vbb/PGvH2ECKAC78yvQnL9bPGKo5vKqAEh+9D2mlK7UtjqA2q8DRi3S2ZCziqoZKH4b4/ELlsvCMEO02vp4IW/cBebduQbfCo3dfOCxywP9ifkS0ZcEVBEUNRSmdlzxMWCFBblATL0z7DKfNGGuN+7pBaNgGj0sFU54Q/bsEpOfI2jUOnbK42V04H8DzbPhIzU+Rqq6wr0+MN44LR2u2g//gq4thR5mjDSRLwUDYVMV4NGHPImBf1aKjXMuO7x9OnFNYVjM7B4uap8KUw0odxtUd/rwBbCc3LBNU5vYdfpAs5jvF3CObt+emY4McsJ/2vIeReWRYNkOrJV9ibLWTTMO3ugPvfYgDzfpRMWFn1RcHI7p9L3wmjB5wUc10rdLlXRJulBlRRVTyicVYWg2ady68h1zW1jnBQGIKyAidz5iNKh/J9zaoR5+3bMKtSQNhgcHnRGaXzNyCzaMSLQro5/ekCFHOZW1HiH4N5Pw1nW"
 }
